@@ -35,3 +35,6 @@ TypeScriptで作成されていて、解説も出てくる。
 こちらはメッセージ無制限に送ることができる。20プロジェクトまで作成可能。
 プレビュー機能も付いている。
 ![image](https://github.com/user-attachments/assets/369e3948-5785-45f1-a8c5-e6427db7196a)
+
+ぐりぐりやってここまでいった
+![image](https://github.com/user-attachments/assets/839a44e5-47d0-451e-83b5-1c99801d4ba4)
